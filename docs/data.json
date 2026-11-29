@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T22:43:37.895Z",
+ "updatedAt": "2026-11-29T23:04:09.863Z",
  "season": "2026",
  "teamMatch": "MARTESANA",
  "championships": [
@@ -458,9 +458,11 @@
      "dateRaw": "29/11/2026 dom : 18.30",
      "home": "VOLLEY SEGRATE U17 BLU",
      "away": "CEM TORRICELLI ROSSA",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "1 3",
+     "partials": "25/21 20/25 10/25 22/25",
+     "partialsLines": [
+      "25/21 20/25 10/25 22/25"
+     ],
      "venue": "STRUTTURA PRESSOSTATICA S.E.",
      "address": "SEGRATE - VIA MODIGLIANI",
      "mine": false
@@ -953,31 +955,31 @@
      "pos": 4,
      "team": "CEM TORRICELLI ROSSA",
      "club": "CEM TORRICELLI MILANO SSDARL",
-     "points": "9",
-     "played": "5",
-     "won": "3",
+     "points": "12",
+     "played": "6",
+     "won": "4",
      "lost": "2",
-     "setsWon": "9",
-     "setsLost": "9",
-     "setRatio": "1,000",
-     "pointsFor": "409",
-     "pointsAgainst": "381",
-     "pointRatio": "1,07"
+     "setsWon": "12",
+     "setsLost": "10",
+     "setRatio": "1,200",
+     "pointsFor": "505",
+     "pointsAgainst": "458",
+     "pointRatio": "1,10"
     },
     {
      "pos": 5,
      "team": "VOLLEY SEGRATE U17 BLU",
      "club": "VOLLEY SEGRATE ASD",
      "points": "9",
-     "played": "6",
+     "played": "7",
      "won": "3",
-     "lost": "3",
-     "setsWon": "11",
-     "setsLost": "11",
-     "setRatio": "1,000",
-     "pointsFor": "455",
-     "pointsAgainst": "470",
-     "pointRatio": "0,97"
+     "lost": "4",
+     "setsWon": "12",
+     "setsLost": "14",
+     "setRatio": "0,857",
+     "pointsFor": "532",
+     "pointsAgainst": "566",
+     "pointRatio": "0,94"
     },
     {
      "pos": 6,
@@ -1449,9 +1451,11 @@
      "dateRaw": "29/11/2026 dom : 18.30",
      "home": "CALIMAN BRESSO",
      "away": "GEAS VOLLEY",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "0 3",
+     "partials": "18/25 16/25 19/25",
+     "partialsLines": [
+      "18/25 16/25 19/25"
+     ],
      "venue": "SCUOLA MEDIA MANZONI",
      "address": "BRESSO - VIA PATELLANI",
      "mine": false
@@ -1993,16 +1997,16 @@
      "pos": 5,
      "team": "GEAS VOLLEY",
      "club": "GEAS VOLLEY ASD",
-     "points": "8",
-     "played": "6",
-     "won": "2",
+     "points": "11",
+     "played": "7",
+     "won": "3",
      "lost": "4",
-     "setsWon": "11",
+     "setsWon": "14",
      "setsLost": "12",
-     "setRatio": "0,917",
-     "pointsFor": "471",
-     "pointsAgainst": "488",
-     "pointRatio": "0,97"
+     "setRatio": "1,167",
+     "pointsFor": "546",
+     "pointsAgainst": "541",
+     "pointRatio": "1,01"
     },
     {
      "pos": 6,
@@ -2024,15 +2028,15 @@
      "team": "CALIMAN BRESSO",
      "club": "POL. CIRCOLO GIOVANILE BRESSO",
      "points": "2",
-     "played": "6",
+     "played": "7",
      "won": "1",
-     "lost": "5",
+     "lost": "6",
      "setsWon": "5",
-     "setsLost": "17",
-     "setRatio": "0,294",
-     "pointsFor": "396",
-     "pointsAgainst": "515",
-     "pointRatio": "0,77"
+     "setsLost": "20",
+     "setRatio": "0,250",
+     "pointsFor": "449",
+     "pointsAgainst": "590",
+     "pointRatio": "0,76"
     },
     {
      "pos": 8,
