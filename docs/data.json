@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T07:46:14.997Z",
+ "updatedAt": "2026-12-04T23:48:57.513Z",
  "season": "2026",
  "teamMatch": "MARTESANA",
  "championships": [
@@ -1519,9 +1519,11 @@
      "dateRaw": "04/12/2026 ven : 21.00",
      "home": "PALLAVOLO RONDO' MUGGIO'",
      "away": "BILLA VOLLEY MILANO GIALLA",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "0 3",
+     "partials": "15/25 14/25 9/25",
+     "partialsLines": [
+      "15/25 14/25 9/25"
+     ],
      "venue": "PALAZZETTO FERRUCCIO PARRI",
      "address": "MUGGIO' - VIA MONTEGRAPPA ANGOLO VIA LIBERTA'",
      "mine": false
@@ -1941,16 +1943,16 @@
      "pos": 1,
      "team": "BILLA VOLLEY MILANO GIALLA",
      "club": "BILLA VOLLEY TEAM",
-     "points": "21",
-     "played": "7",
-     "won": "7",
+     "points": "24",
+     "played": "8",
+     "won": "8",
      "lost": "0",
-     "setsWon": "21",
+     "setsWon": "24",
      "setsLost": "0",
      "setRatio": "MAX",
-     "pointsFor": "525",
-     "pointsAgainst": "334",
-     "pointRatio": "1,57"
+     "pointsFor": "600",
+     "pointsAgainst": "372",
+     "pointRatio": "1,61"
     },
     {
      "pos": 2,
@@ -2017,15 +2019,15 @@
      "team": "PALLAVOLO RONDO' MUGGIO'",
      "club": "PALLAVOLO RONDO' MUGGIO'",
      "points": "6",
-     "played": "7",
+     "played": "8",
      "won": "2",
-     "lost": "5",
+     "lost": "6",
      "setsWon": "6",
-     "setsLost": "17",
-     "setRatio": "0,353",
-     "pointsFor": "420",
-     "pointsAgainst": "544",
-     "pointRatio": "0,77"
+     "setsLost": "20",
+     "setRatio": "0,300",
+     "pointsFor": "458",
+     "pointsAgainst": "619",
+     "pointRatio": "0,74"
     },
     {
      "pos": 7,
