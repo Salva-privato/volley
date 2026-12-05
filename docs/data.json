@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:48:57.513Z",
+ "updatedAt": "2026-12-05T23:05:45.173Z",
  "season": "2026",
  "teamMatch": "MARTESANA",
  "championships": [
@@ -492,9 +492,11 @@
      "dateRaw": "05/12/2026 sab : 17.45",
      "home": "A.S.D CITTA' DI OPERA GIALLA",
      "away": "CEM TORRICELLI ROSSA",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "3 0",
+     "partials": "26/24 25/23 25/19",
+     "partialsLines": [
+      "26/24 25/23 25/19"
+     ],
      "venue": "PALESTRA COMUNALE OPERA",
      "address": "OPERA - VIA DANTE ALIGHIERI",
      "mine": false
@@ -940,31 +942,31 @@
      "pos": 3,
      "team": "A.S.D CITTA' DI OPERA GIALLA",
      "club": "A.S.D CITTA' DI OPERA",
-     "points": "12",
-     "played": "7",
-     "won": "4",
+     "points": "15",
+     "played": "8",
+     "won": "5",
      "lost": "3",
-     "setsWon": "14",
+     "setsWon": "17",
      "setsLost": "10",
-     "setRatio": "1,400",
-     "pointsFor": "520",
-     "pointsAgainst": "497",
-     "pointRatio": "1,05"
+     "setRatio": "1,700",
+     "pointsFor": "596",
+     "pointsAgainst": "563",
+     "pointRatio": "1,06"
     },
     {
      "pos": 4,
      "team": "CEM TORRICELLI ROSSA",
      "club": "CEM TORRICELLI MILANO SSDARL",
      "points": "12",
-     "played": "6",
+     "played": "7",
      "won": "4",
-     "lost": "2",
+     "lost": "3",
      "setsWon": "12",
-     "setsLost": "10",
-     "setRatio": "1,200",
-     "pointsFor": "505",
-     "pointsAgainst": "458",
-     "pointRatio": "1,10"
+     "setsLost": "13",
+     "setRatio": "0,923",
+     "pointsFor": "571",
+     "pointsAgainst": "534",
+     "pointRatio": "1,07"
     },
     {
      "pos": 5,
