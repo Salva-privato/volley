@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T23:05:45.173Z",
+ "updatedAt": "2026-12-06T23:13:33.290Z",
  "season": "2026",
  "teamMatch": "MARTESANA",
  "championships": [
@@ -509,9 +509,11 @@
      "dateRaw": "06/12/2026 dom : 18.30",
      "home": "VOLLEY SEGRATE U17 BLU",
      "away": "G.S. CAGLIERO ROSSA",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "3 1",
+     "partials": "25/14 15/25 25/19 25/13",
+     "partialsLines": [
+      "25/14 15/25 25/19 25/13"
+     ],
      "venue": "STRUTTURA PRESSOSTATICA S.E.",
      "address": "SEGRATE - VIA MODIGLIANI",
      "mine": false
@@ -524,9 +526,11 @@
      "dateRaw": "06/12/2026 dom : 18.30",
      "home": "MI3 VOLLEY ROSSA",
      "away": "MARTESANA VOLLEY COLOGNO",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "0 3",
+     "partials": "14/25 18/25 13/25",
+     "partialsLines": [
+      "14/25 18/25 13/25"
+     ],
      "venue": "CENTRO POLIFUNZIONALE - SC. MEDIA",
      "address": "BASIGLIO - MILANO 3 - PIAZZA LEONARDO DA VINCI 1",
      "mine": true
@@ -539,9 +543,11 @@
      "dateRaw": "06/12/2026 dom : 15.15",
      "home": "ASPES VOLLEY CUS STATALE MEDNOW",
      "away": "AD ASTRA - BELLATRIX",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "3 0",
+     "partials": "25/11 25/7 25/8",
+     "partialsLines": [
+      "25/11 25/7 25/8"
+     ],
      "venue": "CENTRO SPORTIVO ISU",
      "address": "MILANO - VIA VALVASSORI PERONI 21",
      "mine": false
@@ -912,31 +918,31 @@
      "pos": 1,
      "team": "ASPES VOLLEY CUS STATALE MEDNOW",
      "club": "ASPES VOLLEY ASD",
-     "points": "21",
-     "played": "7",
-     "won": "7",
+     "points": "24",
+     "played": "8",
+     "won": "8",
      "lost": "0",
-     "setsWon": "21",
+     "setsWon": "24",
      "setsLost": "1",
-     "setRatio": "21,000",
-     "pointsFor": "553",
-     "pointsAgainst": "337",
-     "pointRatio": "1,64"
+     "setRatio": "24,000",
+     "pointsFor": "628",
+     "pointsAgainst": "363",
+     "pointRatio": "1,73"
     },
     {
      "pos": 2,
      "team": "MARTESANA VOLLEY COLOGNO",
      "club": "MARTESANA VOLLEY COLOGNO MONZ.",
-     "points": "18",
-     "played": "7",
-     "won": "6",
+     "points": "21",
+     "played": "8",
+     "won": "7",
      "lost": "1",
-     "setsWon": "19",
+     "setsWon": "22",
      "setsLost": "5",
-     "setRatio": "3,800",
-     "pointsFor": "578",
-     "pointsAgainst": "442",
-     "pointRatio": "1,31"
+     "setRatio": "4,400",
+     "pointsFor": "653",
+     "pointsAgainst": "487",
+     "pointRatio": "1,34"
     },
     {
      "pos": 3,
@@ -955,6 +961,21 @@
     },
     {
      "pos": 4,
+     "team": "VOLLEY SEGRATE U17 BLU",
+     "club": "VOLLEY SEGRATE ASD",
+     "points": "12",
+     "played": "8",
+     "won": "4",
+     "lost": "4",
+     "setsWon": "15",
+     "setsLost": "15",
+     "setRatio": "1,000",
+     "pointsFor": "622",
+     "pointsAgainst": "637",
+     "pointRatio": "0,98"
+    },
+    {
+     "pos": 5,
      "team": "CEM TORRICELLI ROSSA",
      "club": "CEM TORRICELLI MILANO SSDARL",
      "points": "12",
@@ -969,64 +990,49 @@
      "pointRatio": "1,07"
     },
     {
-     "pos": 5,
-     "team": "VOLLEY SEGRATE U17 BLU",
-     "club": "VOLLEY SEGRATE ASD",
-     "points": "9",
-     "played": "7",
-     "won": "3",
-     "lost": "4",
-     "setsWon": "12",
-     "setsLost": "14",
-     "setRatio": "0,857",
-     "pointsFor": "532",
-     "pointsAgainst": "566",
-     "pointRatio": "0,94"
-    },
-    {
      "pos": 6,
      "team": "MI3 VOLLEY ROSSA",
      "club": "ASD MI3 VOLLEY",
      "points": "5",
-     "played": "7",
+     "played": "8",
      "won": "2",
-     "lost": "5",
+     "lost": "6",
      "setsWon": "8",
-     "setsLost": "18",
-     "setRatio": "0,444",
-     "pointsFor": "477",
-     "pointsAgainst": "593",
-     "pointRatio": "0,80"
+     "setsLost": "21",
+     "setRatio": "0,381",
+     "pointsFor": "522",
+     "pointsAgainst": "668",
+     "pointRatio": "0,78"
     },
     {
      "pos": 7,
      "team": "AD ASTRA - BELLATRIX",
      "club": "AD ASTRA ASD",
      "points": "3",
-     "played": "7",
+     "played": "8",
      "won": "1",
-     "lost": "6",
+     "lost": "7",
      "setsWon": "6",
-     "setsLost": "20",
-     "setRatio": "0,300",
-     "pointsFor": "462",
-     "pointsAgainst": "580",
-     "pointRatio": "0,80"
+     "setsLost": "23",
+     "setRatio": "0,261",
+     "pointsFor": "488",
+     "pointsAgainst": "655",
+     "pointRatio": "0,75"
     },
     {
      "pos": 8,
      "team": "G.S. CAGLIERO ROSSA",
      "club": "G.S. CAGLIERO",
      "points": "1",
-     "played": "6",
+     "played": "7",
      "won": "0",
-     "lost": "6",
-     "setsWon": "4",
-     "setsLost": "18",
-     "setRatio": "0,222",
-     "pointsFor": "374",
-     "pointsAgainst": "528",
-     "pointRatio": "0,71"
+     "lost": "7",
+     "setsWon": "5",
+     "setsLost": "21",
+     "setRatio": "0,238",
+     "pointsFor": "445",
+     "pointsAgainst": "618",
+     "pointRatio": "0,72"
     }
    ]
   },
@@ -1572,9 +1578,11 @@
      "dateRaw": "06/12/2026 dom : 18.30",
      "home": "EXPERIENCE FITNESS CLUB",
      "away": "CALIMAN BRESSO",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "3 0",
+     "partials": "25/22 25/9 25/22",
+     "partialsLines": [
+      "25/22 25/9 25/22"
+     ],
      "venue": "SCUOLA MEDIA",
      "address": "LISSONE - BAREGGIA - Via G. B. Vico 4",
      "mine": false
@@ -1958,6 +1966,21 @@
     },
     {
      "pos": 2,
+     "team": "EXPERIENCE FITNESS CLUB",
+     "club": "LISSONE VOLLEY TEAM",
+     "points": "19",
+     "played": "8",
+     "won": "6",
+     "lost": "2",
+     "setsWon": "20",
+     "setsLost": "8",
+     "setRatio": "2,500",
+     "pointsFor": "660",
+     "pointsAgainst": "520",
+     "pointRatio": "1,27"
+    },
+    {
+     "pos": 3,
      "team": "G.S. SF 82",
      "club": "G.S. SF 82",
      "points": "18",
@@ -1970,21 +1993,6 @@
      "pointsFor": "723",
      "pointsAgainst": "630",
      "pointRatio": "1,15"
-    },
-    {
-     "pos": 3,
-     "team": "EXPERIENCE FITNESS CLUB",
-     "club": "LISSONE VOLLEY TEAM",
-     "points": "16",
-     "played": "7",
-     "won": "5",
-     "lost": "2",
-     "setsWon": "17",
-     "setsLost": "8",
-     "setRatio": "2,125",
-     "pointsFor": "585",
-     "pointsAgainst": "467",
-     "pointRatio": "1,25"
     },
     {
      "pos": 4,
@@ -2036,15 +2044,15 @@
      "team": "CALIMAN BRESSO",
      "club": "POL. CIRCOLO GIOVANILE BRESSO",
      "points": "2",
-     "played": "7",
+     "played": "8",
      "won": "1",
-     "lost": "6",
+     "lost": "7",
      "setsWon": "5",
-     "setsLost": "20",
-     "setRatio": "0,250",
-     "pointsFor": "449",
-     "pointsAgainst": "590",
-     "pointRatio": "0,76"
+     "setsLost": "23",
+     "setRatio": "0,217",
+     "pointsFor": "502",
+     "pointsAgainst": "665",
+     "pointRatio": "0,75"
     },
     {
      "pos": 8,
