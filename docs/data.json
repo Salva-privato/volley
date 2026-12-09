@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T20:15:42.139Z",
+ "updatedAt": "2026-12-09T23:21:14.271Z",
  "season": "2026",
  "teamMatch": "MARTESANA",
  "championships": [
@@ -1625,9 +1625,11 @@
      "dateRaw": "09/12/2026 mer : 21.00",
      "home": "G.S. SF 82",
      "away": "PALLAVOLO RONDO' MUGGIO'",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "3 0",
+     "partials": "25/19 28/26 25/15",
+     "partialsLines": [
+      "25/19 28/26 25/15"
+     ],
      "venue": "SCUOLA MEDIA RODARI",
      "address": "NOVATE MILANESE - VIA PRAMPOLINI 13",
      "mine": false
@@ -1966,6 +1968,21 @@
     },
     {
      "pos": 2,
+     "team": "G.S. SF 82",
+     "club": "G.S. SF 82",
+     "points": "21",
+     "played": "9",
+     "won": "8",
+     "lost": "1",
+     "setsWon": "24",
+     "setsLost": "10",
+     "setRatio": "2,400",
+     "pointsFor": "801",
+     "pointsAgainst": "690",
+     "pointRatio": "1,16"
+    },
+    {
+     "pos": 3,
      "team": "EXPERIENCE FITNESS CLUB",
      "club": "LISSONE VOLLEY TEAM",
      "points": "19",
@@ -1978,21 +1995,6 @@
      "pointsFor": "660",
      "pointsAgainst": "520",
      "pointRatio": "1,27"
-    },
-    {
-     "pos": 3,
-     "team": "G.S. SF 82",
-     "club": "G.S. SF 82",
-     "points": "18",
-     "played": "8",
-     "won": "7",
-     "lost": "1",
-     "setsWon": "21",
-     "setsLost": "10",
-     "setRatio": "2,100",
-     "pointsFor": "723",
-     "pointsAgainst": "630",
-     "pointRatio": "1,15"
     },
     {
      "pos": 4,
@@ -2029,14 +2031,14 @@
      "team": "PALLAVOLO RONDO' MUGGIO'",
      "club": "PALLAVOLO RONDO' MUGGIO'",
      "points": "6",
-     "played": "8",
+     "played": "9",
      "won": "2",
-     "lost": "6",
+     "lost": "7",
      "setsWon": "6",
-     "setsLost": "20",
-     "setRatio": "0,300",
-     "pointsFor": "458",
-     "pointsAgainst": "619",
+     "setsLost": "23",
+     "setRatio": "0,261",
+     "pointsFor": "518",
+     "pointsAgainst": "697",
      "pointRatio": "0,74"
     },
     {
