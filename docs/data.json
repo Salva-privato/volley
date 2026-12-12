@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T01:36:15.681Z",
+ "updatedAt": "2026-12-12T01:24:27.932Z",
  "season": "2026",
  "teamMatch": "MARTESANA",
  "championships": [
@@ -1610,9 +1610,11 @@
      "dateRaw": "11/12/2026 ven : 21.00",
      "home": "GEAS VOLLEY",
      "away": "ASD OSG 2001",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "3 0",
+     "partials": "25/17 25/23 25/19",
+     "partialsLines": [
+      "25/17 25/23 25/19"
+     ],
      "venue": "SCUOLA EL. MARTIRI DELLA LIBERTA''",
      "address": "SESTO SAN GIOVANNI - VIA FIORANI (DI FRONTE AL CIVICO 93)",
      "mine": false
@@ -1642,9 +1644,11 @@
      "dateRaw": "11/12/2026 ven : 21.00",
      "home": "BILLA VOLLEY MILANO GIALLA",
      "away": "EXPERIENCE FITNESS CLUB",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "3 2",
+     "partials": "25/22 25/16 16/25 21/25 15/10",
+     "partialsLines": [
+      "25/22 25/16 16/25 21/25 15/10"
+     ],
      "venue": "I.I.S. V.F. PARETO - CAMPO 1",
      "address": "MILANO - VIA LITTA MODIGNANI 55",
      "mine": false
@@ -1955,16 +1959,16 @@
      "pos": 1,
      "team": "BILLA VOLLEY MILANO GIALLA",
      "club": "BILLA VOLLEY TEAM",
-     "points": "24",
-     "played": "8",
-     "won": "8",
+     "points": "26",
+     "played": "9",
+     "won": "9",
      "lost": "0",
-     "setsWon": "24",
-     "setsLost": "0",
-     "setRatio": "MAX",
-     "pointsFor": "600",
-     "pointsAgainst": "372",
-     "pointRatio": "1,61"
+     "setsWon": "27",
+     "setsLost": "2",
+     "setRatio": "13,500",
+     "pointsFor": "702",
+     "pointsAgainst": "470",
+     "pointRatio": "1,49"
     },
     {
      "pos": 2,
@@ -1985,31 +1989,31 @@
      "pos": 3,
      "team": "EXPERIENCE FITNESS CLUB",
      "club": "LISSONE VOLLEY TEAM",
-     "points": "19",
-     "played": "8",
+     "points": "20",
+     "played": "9",
      "won": "6",
-     "lost": "2",
-     "setsWon": "20",
-     "setsLost": "8",
-     "setRatio": "2,500",
-     "pointsFor": "660",
-     "pointsAgainst": "520",
-     "pointRatio": "1,27"
+     "lost": "3",
+     "setsWon": "22",
+     "setsLost": "11",
+     "setRatio": "2,000",
+     "pointsFor": "758",
+     "pointsAgainst": "622",
+     "pointRatio": "1,22"
     },
     {
      "pos": 4,
      "team": "GEAS VOLLEY",
      "club": "GEAS VOLLEY ASD",
-     "points": "13",
-     "played": "8",
-     "won": "4",
+     "points": "16",
+     "played": "9",
+     "won": "5",
      "lost": "4",
-     "setsWon": "17",
+     "setsWon": "20",
      "setsLost": "14",
-     "setRatio": "1,214",
-     "pointsFor": "650",
-     "pointsAgainst": "646",
-     "pointRatio": "1,01"
+     "setRatio": "1,429",
+     "pointsFor": "725",
+     "pointsAgainst": "705",
+     "pointRatio": "1,03"
     },
     {
      "pos": 5,
@@ -2061,14 +2065,14 @@
      "team": "ASD OSG 2001",
      "club": "ASD OSG 2001",
      "points": "1",
-     "played": "8",
+     "played": "9",
      "won": "0",
-     "lost": "8",
+     "lost": "9",
      "setsWon": "4",
-     "setsLost": "24",
-     "setRatio": "0,167",
-     "pointsFor": "511",
-     "pointsAgainst": "666",
+     "setsLost": "27",
+     "setRatio": "0,148",
+     "pointsFor": "570",
+     "pointsAgainst": "741",
      "pointRatio": "0,77"
     }
    ]
