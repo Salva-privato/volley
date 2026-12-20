@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:14:47.718Z",
+ "updatedAt": "2026-12-20T23:22:09.795Z",
  "season": "2026",
  "teamMatch": "MARTESANA",
  "championships": [
@@ -662,9 +662,11 @@
      "dateRaw": "20/12/2026 dom : 18.30",
      "home": "VOLLEY SEGRATE U17 BLU",
      "away": "AD ASTRA - BELLATRIX",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "3 2",
+     "partials": "15/25 25/18 17/25 32/30 15/12",
+     "partialsLines": [
+      "15/25 25/18 17/25 32/30 15/12"
+     ],
      "venue": "STRUTTURA PRESSOSTATICA S.E.",
      "address": "SEGRATE - VIA MODIGLIANI",
      "mine": false
@@ -992,31 +994,31 @@
      "pos": 5,
      "team": "VOLLEY SEGRATE U17 BLU",
      "club": "VOLLEY SEGRATE ASD",
-     "points": "12",
-     "played": "9",
-     "won": "4",
+     "points": "14",
+     "played": "10",
+     "won": "5",
      "lost": "5",
-     "setsWon": "15",
-     "setsLost": "18",
-     "setRatio": "0,833",
-     "pointsFor": "651",
-     "pointsAgainst": "712",
-     "pointRatio": "0,91"
+     "setsWon": "18",
+     "setsLost": "20",
+     "setRatio": "0,900",
+     "pointsFor": "755",
+     "pointsAgainst": "822",
+     "pointRatio": "0,92"
     },
     {
      "pos": 6,
      "team": "AD ASTRA - BELLATRIX",
      "club": "AD ASTRA ASD",
-     "points": "6",
-     "played": "9",
+     "points": "7",
+     "played": "10",
      "won": "2",
-     "lost": "7",
-     "setsWon": "9",
-     "setsLost": "24",
-     "setRatio": "0,375",
-     "pointsFor": "588",
-     "pointsAgainst": "738",
-     "pointRatio": "0,80"
+     "lost": "8",
+     "setsWon": "11",
+     "setsLost": "27",
+     "setRatio": "0,407",
+     "pointsFor": "698",
+     "pointsAgainst": "842",
+     "pointRatio": "0,83"
     },
     {
      "pos": 7,
@@ -1711,9 +1713,11 @@
      "dateRaw": "20/12/2026 dom : 18.00",
      "home": "ASD OSG 2001",
      "away": "CALIMAN BRESSO",
-     "sets": null,
-     "partials": null,
-     "partialsLines": null,
+     "sets": "2 3",
+     "partials": "25/22 17/25 15/25 25/14 12/15",
+     "partialsLines": [
+      "25/22 17/25 15/25 25/14 12/15"
+     ],
      "venue": "PALESTRA ISTITUTO SAN GAETANO",
      "address": "MILANO - VIA MONTE CENERI 1",
      "mine": false
@@ -2071,31 +2075,31 @@
      "pos": 7,
      "team": "CALIMAN BRESSO",
      "club": "POL. CIRCOLO GIOVANILE BRESSO",
-     "points": "2",
-     "played": "9",
-     "won": "1",
+     "points": "4",
+     "played": "10",
+     "won": "2",
      "lost": "8",
-     "setsWon": "5",
-     "setsLost": "26",
-     "setRatio": "0,192",
-     "pointsFor": "561",
-     "pointsAgainst": "740",
-     "pointRatio": "0,76"
+     "setsWon": "8",
+     "setsLost": "28",
+     "setRatio": "0,286",
+     "pointsFor": "662",
+     "pointsAgainst": "834",
+     "pointRatio": "0,79"
     },
     {
      "pos": 8,
      "team": "ASD OSG 2001",
      "club": "ASD OSG 2001",
-     "points": "1",
-     "played": "9",
+     "points": "2",
+     "played": "10",
      "won": "0",
-     "lost": "9",
-     "setsWon": "4",
-     "setsLost": "27",
-     "setRatio": "0,148",
-     "pointsFor": "570",
-     "pointsAgainst": "741",
-     "pointRatio": "0,77"
+     "lost": "10",
+     "setsWon": "6",
+     "setsLost": "30",
+     "setRatio": "0,200",
+     "pointsFor": "664",
+     "pointsAgainst": "842",
+     "pointRatio": "0,79"
     }
    ]
   }
